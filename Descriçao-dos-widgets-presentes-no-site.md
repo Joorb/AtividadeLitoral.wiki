@@ -1,1 +1,1 @@
-# A seguir, apresentamos uma breve descrição dos widgets que serão utilizados para desenvolver nosso aplicativo
+# A seguir, apresentamos uma breve descrição dos widgets que serão utilizados para desenvolver nosso aplicativo.
