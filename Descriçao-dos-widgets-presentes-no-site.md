@@ -1,7 +1,7 @@
 # A seguir, apresentamos uma breve descrição dos widgets que serão utilizados para desenvolver nosso aplicativo.
 
 ## 1-Image: Será utilizado para mostrar imagens para uma melhor percepção do tema mostrado.
-### Height: define a altura da imagem.
+#### Height: define a altura da imagem.
 ### Width:define a largura da imagem.
 
 <br>
