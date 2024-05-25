@@ -2,7 +2,7 @@
 
 ### Tela de início para você escolher qual cidade quer ver
 <br>
-![Hom](https://github.com/Joorb/AtividadeLitoral/assets/151594529/0ef00c6a-4601-4d8b-8e9e-eb7db8b6ea8b)
+![image](https://github.com/Joorb/AtividadeLitoral/assets/151594529/29cc0939-c091-4dd9-9a09-7f2df6a72904)
 
 <br>
 
