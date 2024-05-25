@@ -2,7 +2,7 @@
 
 ### Tela de início para você escolher qual cidade quer ver
 <br>
-![image](https://github.com/Joorb/AtividadeLitoral/assets/151594529/29cc0939-c091-4dd9-9a09-7f2df6a72904)
+![Hom](https://github.com/Joorb/AtividadeLitoral/assets/151594529/47b6884c-0220-4fae-9064-cdd748583e15)
 
 <br>
 
@@ -16,12 +16,12 @@
 
 <br>
 
-### Tela referente a cidade de "São Sebastião". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
+### Tela referente a cidade "São Sebastião". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
 ![SãoSebas](https://github.com/Joorb/AtividadeLitoral/assets/151594529/3b36c3d8-cfea-4cf4-a54b-d5b8794f12c2)
 
 <br>
 
-### Tela referente a cidade de Itanhaém. As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
+### Tela referente a cidade "Itanhaém". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
 ![Itanha](https://github.com/Joorb/AtividadeLitoral/assets/151594529/a911466e-605f-405f-98d8-2e2345fe81bb)
 
 <br>
