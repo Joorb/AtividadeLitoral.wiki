@@ -1,10 +1,9 @@
 # A seguir, apresentaremos uma breve explicação das telas que estarão incluídas em nosso futuro aplicativo. Todas as telas tem o fundo com um degradê do azul ao laranja representando consecutivamente o mar e a areia presente nas praias.
 
 ### Tela de início para você escolher qual cidade quer ver
-<br>
-![Hom](https://github.com/Joorb/AtividadeLitoral/assets/151594529/47b6884c-0220-4fae-9064-cdd748583e15)
 
-<br>
+![inic](https://github.com/Joorb/AtividadeLitoral/assets/151594529/acf3ed9a-3341-408f-8f3d-1a4ad0268a02)
+
 
 ### Tela referente a cidade "Santos". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
 ![Sant](https://github.com/Joorb/AtividadeLitoral/assets/151594529/8d0c756d-5c2c-48d3-a7e8-66991cb5622e)
