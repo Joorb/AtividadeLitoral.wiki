@@ -12,13 +12,13 @@
 <br>
 
 
-## 3-TextButton: Esse widget cria um texto que tem as funcionalidades de um botão
+## 3-TextButton: Esse widget cria um texto que tem as funcionalidades de um botão.
  onPressed: A função que será chamada quando o botão for pressionado.
 
 <br>
 
 
-## 4-IconButton: Esse widget cria um ícone que tem as funcionalidades de um botão
+## 4-IconButton: Esse widget cria um ícone que tem as funcionalidades de um botão.
  icon: O ícone a ser exibido, este é um parâmetro obrigatório.
  onPressed: A função que será chamada quando o botão for pressionado.
  iconSize: Define o tamanho do ícone.
@@ -36,10 +36,10 @@
 <br>
 
 
-## 6-Icon: São símbolos que facilitam a associação de atalhos, arquivos ou pastas
+## 6-Icon: São símbolos que facilitam a associação de atalhos, arquivos ou pastas.
  Size: Define o tamanho do ícone.
 
 <br>
 
 
-## 7-AppBar: Uma AppBar consiste em uma barra de ferramentas e potencialmente outros widgets
+## 7-AppBar: Uma AppBar consiste em uma barra de ferramentas e potencialmente outros widgets.
