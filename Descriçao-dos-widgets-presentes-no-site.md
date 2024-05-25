@@ -2,7 +2,7 @@
 
 ## 1-Image: Será utilizado para mostrar imagens para uma melhor percepção do tema mostrado.
 #### Height: define a altura da imagem.
-#### Width:define a largura da imagem.
+#### Width: define a largura da imagem.
 
 <br>
 
