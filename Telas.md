@@ -2,25 +2,25 @@
 
 ### Tela de início para você escolher qual cidade quer ver
 
-![inic](https://github.com/Joorb/AtividadeLitoral/assets/151594529/acf3ed9a-3341-408f-8f3d-1a4ad0268a02)
+![a](https://github.com/Joorb/AtividadeLitoral/assets/151594529/0c9a23ad-9e5b-4e54-bc21-543086663bb6)
 
 
 ### Tela referente a cidade "Santos". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
-![Sant](https://github.com/Joorb/AtividadeLitoral/assets/151594529/8d0c756d-5c2c-48d3-a7e8-66991cb5622e)
+![b](https://github.com/Joorb/AtividadeLitoral/assets/151594529/e8b37d40-d0c8-431c-8f6f-040df3ace803)
 
 <br>
 
 ### Tela referente a cidade "Guarujá". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
-![Guaru](https://github.com/Joorb/AtividadeLitoral/assets/151594529/2a885311-bbe1-4a0c-8208-2ecb74fe0b03)
+![c](https://github.com/Joorb/AtividadeLitoral/assets/151594529/67bae163-1f9d-41ee-9f8b-b5d86249095b)
 
 <br>
 
 ### Tela referente a cidade "São Sebastião". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
-![SãoSebas](https://github.com/Joorb/AtividadeLitoral/assets/151594529/3b36c3d8-cfea-4cf4-a54b-d5b8794f12c2)
+![d](https://github.com/Joorb/AtividadeLitoral/assets/151594529/cfa5825b-20a5-4a9f-ac2c-d768d9d04d52)
 
 <br>
 
 ### Tela referente a cidade "Itanhaém". As duas setas em cima caso queira ver a próxima ou a cidade anterior e o ícone de casa caso queira voltar para a página inicial
-![Itanha](https://github.com/Joorb/AtividadeLitoral/assets/151594529/a911466e-605f-405f-98d8-2e2345fe81bb)
+![e](https://github.com/Joorb/AtividadeLitoral/assets/151594529/7b0092cd-7156-418b-accc-c1fe468e444d)
 
 <br>
