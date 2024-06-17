@@ -1,4 +1,4 @@
-Eu e meu colega Pedro Almeida programamos juntos, em chamada, enfrentamos diversos desafios durante o processo de produção do aplicativo, mas os materiais indicados pela Professora Aline e alguns vídeos no youtube fizeram ser possível a finalização desse projeto.
+Eu e meu colega Pedro Almeida programamos juntos, em chamada. enfrentamos diversos desafios durante o processo de produção do aplicativo, mas os materiais indicados pela Professora Aline e alguns vídeos no youtube fizeram ser possível a producão desse projeto.
 
 
 ![Captura de tela 2024-06-16 233137](https://github.com/Joorb/AtividadeLitoral/assets/151594529/b607f015-f701-4e50-9594-053be6226cb1)
